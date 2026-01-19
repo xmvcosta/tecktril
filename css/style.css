@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+/****RESET BÁSICO****/
+/*RESET BÁSICO*/
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+html,
+body {
+  height: 100vh;
+  font-size: 1em;
+}
+
+body{
+    background-color: #e5e5e5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*IMAGENS*/
+img {
+  max-width: 100%;
+  display: block;
+  margin: auto;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 45%);
+}
+
+/*TAGS*/
+header{
+    width: 100%; 
+    background-color: aliceblue;
+    padding: 10px;
+    display: flex;
+}
+
+/*TOPO*/
+#topo{
+    /* background-color: red; */
+    /* width: 100%; */
+    width: 1086px; 
+    margin: 0 auto;
+    display: flex;
+    align-content: space-between;
+    color: #777777;
+    padding: 10px;
+}
+
+#topoinfo{
+    /* background-color: yellow; */
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#topo img{
+  /* position: relative; */
+  /* left: 100; */
+/* flex: 1; */
+/* width: 1400px; */
+}
+
+#topoinfo span{
+    border-bottom: 1px solid #ccc;
+    text-align: right;
+    padding: 5px;
+}
+
+#carrossel{
+    padding: 20px;
+    /* background-color: #1ebe56; */
+    background: repeating-linear-gradient(
+    to bottom,
+    black 0px,      /* Início da faixa azul */
+    black 2px,     /* Fim da faixa azul */
+    #00307F 2px,    /* Início da faixa verde */
+    #00307F 4px     /* Fim da faixa verde */
+  );
+  font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #00BFFF;
+    width: 100%;
+}
+
+#carrossel img{
+  width: 1086px;
+  border: 2px solid brown;  
+  margin-bottom: 14px;
+}
+
+#carrossel-int{
+  text-align: center;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul,
+nav li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul {
+  display: flex;
+}
+
+nav a {
+  display: block;
+  padding: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #696969;
+  /* text-shadow: 2px 2px 2px black; */
+  cursor: pointer;
+  /* transition: all 1s linear; */
+  border-bottom: 3px solid #00008B;
+  margin: 5px;
+}
+
+nav .active a,
+nav a:hover {
+  background-color: blue;
+  color: #FFFFFF;
+  border-radius: 5px;
+}
+
+#whatsfixo{
+  /* display: block; */
+  position: fixed;
+  bottom: 5%;
+  right: 10px;
+  font-size: 2.5rem;
+  background-color: green;
+  color: white;
+  border-radius: 10%;
+  padding: 10px;
+}
+
+.fa-whatsapp {
+  color: green;
+  font-weight: bolder;
+}
+
+.fa-whatsapp:hover {
+  background-color: #fff;
+  padding: 4px;
+  border-radius: 10%;
+}
+
+.btn-whatsapp {
+  background-color: #054b16;
+  color: #fff;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe56;
+}
+
+
+/*MAIN*/
+main{
+  max-width: 1086px;
+  width: 100%;
+  display: flex;
+  justify-content: left;
+  background: #fff;
+
+}
+
+#prod-container{
+    background-color: white;
+    padding: 1em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    
+    /* width: 230px;     */
+    justify-content: center;
+    margin: 0 auto;
+}
+.prod-info{
+    /* background-color: red; */
+    padding: 1em;
+    width: 230px;
+    /* max-width: 300px; */
+    /* background-color: red;    */
+}
+
+.prod-info h2{
+    color:#00307F;
+    border-bottom: 2px solid #999;
+    font-size: 1.2em;
+    margin-bottom: 1em;
+    
+}
+
+.prod-info p{
+    font-family: arial;
+    /* font-size: 13px; */
+    color: #666666;
+}
+
+.prod-info a{
+    color: #8E1914;
+    text-decoration: underline;
+    
+}
+
+/*FEIRAS E EVENTOS*/
+#feiras-eventos{
+  background-color: white;
+  min-width: 230px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  text-align: center;
+  padding: 1em;
+  margin: 1em;
+}
+
+#feiras-eventos span{
+  margin-top: 1em;
+  font-size: 1em;
+  color: #00307f;
+  
+}
+
+#mais-fotos{
+  background-image: url(/img/index/mais_fotos.jpg);
+  height: 100px;
+  margin: 5px;
+  padding: 2em  ;
+  
+}
+
+#mais-fotos a{
+  /* position: relative; */
+  bottom: 2px;
+  color: brown;
+  text-decoration: none;
+  /* margin: 5px; */
+  font-size: 1em;
+  font-weight: 700;
+  background-color: white;
+  /* opacity: 0.5; */
+}
+
+/* .linha_index{
+  background-color: brown;
+  height: 4px;
+  width: 100%;
+} */
+
+/*Footer*/
+footer{
+  width: 1083px;
+  background-color: #ccc;
+  text-align: center;
+  padding: 12px;
+  border-top: 5px solid brown;
+}
