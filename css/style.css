@@ -226,6 +226,11 @@ main{
 }
 
 /*FEIRAS E EVENTOS*/
+hr {
+  border:1px solid #ccc;
+  margin: 3px 0;
+  width: 100%;
+}
 #feiras-eventos{
   background-color: white;
   min-width: 230px;
@@ -234,22 +239,41 @@ main{
   text-align: center;
   padding: 1em;
   margin: 1em;
+  color: #696969;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
 }
 
 #feiras-eventos span{
-  margin-top: 1em;
   font-size: 1em;
   color: #00307f;
+  text-decoration: underline
   
 }
 
-#mais-fotos{
+#feiras-eventos img{
+  margin: 0.8em 0;
+  
+  
+}
+
+.feiras-content{
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  
+}
+
+/* #mais-fotos{
   background-image: url(/img/index/mais_fotos.jpg);
   height: 100px;
   margin: 5px;
   padding: 2em  ;
   
-}
+} */
 
 #mais-fotos a{
   /* position: relative; */
